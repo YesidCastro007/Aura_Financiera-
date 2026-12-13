@@ -150,7 +150,7 @@ export function Plan() {
           xTitle="Año"
           xLabels={series.map((p) => String(p.year))}
           series={[
-            { name: 'Valor con interés', values: series.map((p) => p.value), tone: 'accent' },
+            { name: 'Valor con interés', values: series.map((p) => p.value), tone: 'pos' },
             { name: 'Capital aportado', values: series.map((p) => p.contributed), tone: 'muted', dashed: true },
           ]}
         />
